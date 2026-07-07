@@ -3,8 +3,6 @@
   margin: 0;
   box-sizing: border-box;
 }
-
-body {
-  background-color: #010101;
-  overflow: hidden;
+#img-containers img{
+  opacity: 0;
 }

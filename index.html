@@ -2,14 +2,23 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>three-js</title>
+    <title>Ayush.dev</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
   <body>
-    <div id="app">
-      <canvas></canvas>
-    </div>
-    <script type="module" src="/src/main.js"></script>
+    <main>
+      <div class="w-full h-screen relative  " id="img-containers">
+        <div class=" w-full h-screen absolute z-[1] " id="image1">
+          <img class="w-full h-full object-cover" src="https://images.pexels.com/photos/28551568/pexels-photo-28551568.jpeg" alt="">
+        </div>
+        <div class=" w-full h-screen absolute z-[0] " id="image2">
+          <img class="w-full h-full object-cover" src="https://images.pexels.com/photos/33978450/pexels-photo-33978450.jpeg" alt="">
+        </div>
+      </div>
+      <div class="page2 w-full h-screen"></div>
+    </main>
+    
   </body>
+  <script type="module" src="/src/main.js"></script>
 </html>
